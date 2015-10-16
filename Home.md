@@ -1,3 +1,6 @@
+#Name: Ali Zain Bhatti
+### Roll No: 30
+
 # Relational DataBase (SQL)
 A relational database is a collection of data items organized as a set of formally-described tables from which data can be accessed or reassembled in many different ways without having to reorganize the database tables..The various software systems used to maintain relational databases are known as Relational Database Management Systems (RDBMS).
 Virtually all relational database systems use SQL (Structured Query Language)such (asSQL Server)(MySQL)(Oracle) as the language for querying and maintaining the database.
